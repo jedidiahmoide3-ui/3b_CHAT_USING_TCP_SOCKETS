@@ -32,7 +32,7 @@ while True:
 ```
 ## OUPUT
 
-![Uploading image.png…]()
+<img width="1037" height="272" alt="image" src="https://github.com/user-attachments/assets/3c42b65d-eb04-4d24-b3e0-18e25cd23e78" />
 
 ## RESULT
 Thus, the python program for creating Chat using TCP Sockets Links was successfully 
